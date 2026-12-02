@@ -96,6 +96,17 @@ Application scale: 20 px page title, 16 px panel title, 14 px body, 13 px table 
 - **Experience, education and credentials:** a two-column timeline with dates in Plex Mono on the left.
 - **Contact:** an Ink section with large type and direct links.
 
+### Signature details
+
+These are carried over from the earlier personal site (blackstall.github.io) and translated to Graphite. They
+are the only deliberate exceptions to the radius and motion rules above.
+
+- **Bracket-tick labels** (`.tick`): Oxford corner ticks around a mono label, used for section indices.
+- **Accent phrase:** one phrase per headline in Oxford Blue (`.accent`), such as the role in the hero.
+- **Arch portrait:** a fully rounded top with a 6 px Oxford frame, and two floating tag chips (pill-shaped, white).
+- **Skills ticker:** an Ink band of slowly scrolling focus areas, separated by `✳`. It stops under reduced motion.
+- **Closing block:** a single Oxford panel with a large centred call to action.
+
 ## 7. Content rules
 
 - Write in the first person, in plain language. Every result is a measured figure with its test set named.

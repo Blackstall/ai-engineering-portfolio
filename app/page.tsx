@@ -14,85 +14,113 @@ import {
   site,
 } from "@/content/site";
 
-function SectionHead({ index, title, aside }: { index: string; title: string; aside?: string }) {
+function SectionHead({ index, title, aside }: { index: string; title: React.ReactNode; aside?: string }) {
   return (
     <div className="grid gap-4 border-t border-ink pt-5 md:grid-cols-12">
-      <p className="eyebrow md:col-span-3">{index}</p>
-      <h2 className="font-display text-[34px] font-semibold leading-[1.05] tracking-[-0.03em] md:col-span-6 md:text-[40px]">{title}</h2>
+      <p className="md:col-span-3"><span className="tick">{index}</span></p>
+      <h2 className="font-display text-[34px] font-bold leading-[1.05] tracking-[-0.03em] md:col-span-6 md:text-[42px]">{title}</h2>
       {aside && <p className="text-[14px] leading-relaxed text-slate2 md:col-span-3">{aside}</p>}
     </div>
   );
 }
+
+const ticker = [
+  "Financial crime & fraud", "Corporate due diligence", "AML / KYC controls", "Retrieval-augmented generation",
+  "Machine learning", "Agentic workflows", "Document AI", "Natural language to SQL", "Python · FastAPI",
+  "React · TypeScript", "SQL · Power BI", "Excel VBA · Power Automate", "Evaluation & audit trails",
+];
+
+const whatIDo: [string, string, string][] = [
+  [
+    "01",
+    "Financial crime review",
+    "Corporate transaction review at scale, mule-account and monitoring alerts, and STR assessment support: compiling the transaction analysis and customer context, then escalating what does not hold up.",
+  ],
+  [
+    "02",
+    "Corporate due diligence",
+    "Verifying non-individual customers and beneficiaries through internal records, documents and public sources, with controlled whitelisting, maker-checker validation and a complete audit trail.",
+  ],
+  [
+    "03",
+    "AI engineering & automation",
+    "Building the tools that remove the manual bottleneck: retrieval assistants, risk models, agent workflows, document extraction and analytics, each one measured and with the decision left to a person.",
+  ],
+];
 
 export default function Home() {
   return (
     <>
       {/* Hero */}
       <section className="relative">
-        <div className="mx-auto grid max-w-page gap-10 px-4 pt-12 sm:px-6 md:grid-cols-12 md:pt-20">
-          <div className="md:col-span-7 md:pb-24">
-            <p className="eyebrow">Kuala Lumpur · Corporate fraud → AI engineering</p>
-            <h1 className="mt-6 font-display text-[clamp(52px,8.2vw,104px)] font-semibold leading-[0.92] tracking-[-0.045em]">
-              Farris
-              <br />
-              Nasarudin
+        <div className="mx-auto grid max-w-page items-center gap-12 px-4 pb-16 pt-12 sm:px-6 md:grid-cols-12 md:pb-20 md:pt-20">
+          <div className="md:col-span-7">
+            <p className="tick">Hello there</p>
+            <h1 className="mt-6 font-display text-[clamp(44px,6.4vw,84px)] font-extrabold leading-[0.98] tracking-[-0.045em]">
+              I&apos;m Farris Nasarudin, <span className="accent">financial crime analyst</span> building AI for banking.
             </h1>
-            <p className="mt-8 max-w-[34ch] font-display text-[22px] font-medium leading-snug tracking-[-0.015em] text-ink md:text-[26px]">
-              I review corporate fraud cases for a living, and build the AI systems that make that kind of work
-              faster to do and easier to audit.
+            <p className="mt-7 max-w-[56ch] text-[17px] leading-relaxed">
+              Senior Case Management Officer for corporate fraud in Kuala Lumpur. I have reviewed{" "}
+              <strong className="font-semibold text-ink">RM440M+</strong> in corporate transactions, and I build the
+              retrieval, machine learning, agent and analytics systems that make that work faster and easier to audit.
+              I am looking for an AI engineering, data or financial-crime technology role, through internal transfer
+              or a new opportunity.
             </p>
-            <p className="mt-5 max-w-[58ch] text-[16px] leading-relaxed">
-              My day job is transaction review, corporate due diligence and alert investigation. In parallel I design
-              and build retrieval assistants, risk models, agent workflows, document extraction and analytics tools.
-              Every one keeps the evidence visible and leaves the final decision with a person. I am now looking for
-              an AI engineering, data or financial-crime technology role, through internal transfer or a new
-              opportunity.
-            </p>
-            <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
-              <a href="#work" className="inline-flex h-11 items-center bg-oxford px-5 text-[14px] font-medium text-white hover:bg-oxford-700">
-                See selected work
+            <div className="mt-9 flex flex-wrap items-center gap-3">
+              <a href="#work" className="inline-flex h-12 items-center gap-2 rounded-md bg-oxford px-6 text-[15px] font-semibold text-white hover:bg-oxford-700">
+                View my work
               </a>
-              <a href={`mailto:${site.email}`} className="link-arrow text-[14px]">
-                {site.email}
+              <a href={site.linkedin} className="inline-flex h-12 items-center gap-2 rounded-md border border-silver bg-white px-6 text-[15px] font-semibold text-ink hover:border-graphite">
+                Full CV on LinkedIn <ArrowUpRight />
               </a>
             </div>
           </div>
 
-          {/* Portrait plate */}
-          <div className="md:col-span-4 md:col-start-9">
-            <figure className="relative md:mt-2">
-              <div className="bg-[#0d0d0d]">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src={asset("/portrait.jpg")}
-                  alt="Portrait of Farris Nasarudin"
-                  width={900}
-                  height={1125}
-                  className="block aspect-[4/5] w-full object-cover object-top"
-                />
-              </div>
-              <figcaption className="grid grid-cols-[auto_1fr] gap-x-4 border-x border-b border-silver bg-white px-4 py-3 text-[12.5px]">
-                <span className="eyebrow pt-px">Now</span>
-                <span className="text-ink">Senior Case Management Officer, Corporate Fraud</span>
-                <span className="eyebrow pt-px">Next</span>
-                <span className="text-ink">AI engineering · data · fin-crime technology</span>
-              </figcaption>
-            </figure>
+          {/* Arch portrait */}
+          <div className="relative mx-auto w-full max-w-[400px] md:col-span-5 md:col-start-8 md:max-w-none md:pl-6">
+            <span className="chip-float right-0 top-[14%] md:-right-2">Corporate fraud</span>
+            <span className="chip-float bottom-[12%] left-0 md:-left-2">AI engineering</span>
+            <div className="overflow-hidden rounded-t-[999px] rounded-b-md border-[6px] border-oxford bg-[#0d0d0d]">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={asset("/portrait.jpg")}
+                alt="Portrait of Farris Nasarudin"
+                width={900}
+                height={1125}
+                className="block aspect-[4/5] w-full object-cover object-top"
+              />
+            </div>
+          </div>
+        </div>
+
+        {/* Ticker */}
+        <div className="ticker border-y border-ink bg-ink py-3.5 text-white" aria-label="Areas of work">
+          <div className="ticker-track">
+            {[0, 1].map((k) => (
+              <ul key={k} className="flex shrink-0 items-center" aria-hidden={k === 1}>
+                {ticker.map((t) => (
+                  <li key={t} className="flex items-center whitespace-nowrap px-5 font-display text-[15px] font-semibold tracking-[-0.01em]">
+                    {t}
+                    <span className="ml-10 text-[#AFC3DE]" aria-hidden>✳</span>
+                  </li>
+                ))}
+              </ul>
+            ))}
           </div>
         </div>
 
         {/* Ledger */}
         <div className="mx-auto max-w-page px-4 sm:px-6">
-          <dl className="mt-14 grid border-y border-silver sm:grid-cols-2 md:mt-16 md:grid-cols-4">
+          <dl className="grid grid-cols-2 gap-px border-b border-silver bg-silver md:grid-cols-4">
             {[
               ["Transactions reviewed", "RM440M+", "Corporate, aggregate value"],
               ["Reporting time saved", "~30%", "Excel and VBA workflows at work"],
               ["Degree", "B.Sc. IS", "CGPA 3.56 · Best Student Award"],
               ["Open-source AI work", "Measured", "Frozen test sets, results published"],
-            ].map(([k, v, n], i) => (
-              <div key={k} className={`px-0 py-5 sm:px-5 ${i > 0 ? "border-t border-silver sm:border-t-0 sm:border-l" : ""} ${i === 2 ? "sm:border-l-0 md:border-l" : ""} ${i >= 2 ? "sm:border-t md:border-t-0" : ""}`}>
+            ].map(([k, v, n]) => (
+              <div key={k} className="bg-paper px-3 py-6 sm:px-5">
                 <dt className="eyebrow">{k}</dt>
-                <dd className="mt-2 font-mono text-[26px] font-medium tracking-[-0.02em] text-ink num">{v}</dd>
+                <dd className="mt-2 font-display text-[26px] font-extrabold md:text-[32px] tracking-[-0.03em] text-oxford num">{v}</dd>
                 <dd className="mt-1 text-[12.5px] text-slate2">{n}</dd>
               </div>
             ))}
@@ -100,11 +128,29 @@ export default function Home() {
         </div>
       </section>
 
+      {/* What I do */}
+      <section id="about" className="mx-auto max-w-page scroll-mt-16 px-4 pt-24 sm:px-6">
+        <SectionHead
+          index="01 — What I do"
+          title={<>Three things I get paid to be <span className="accent">right about.</span></>}
+          aside="Operations context and engineering in the same person: I can work the case, and build the tool that speeds it up."
+        />
+        <div className="mt-8 grid gap-px border border-silver bg-silver md:grid-cols-3">
+          {whatIDo.map(([n, t, d]) => (
+            <div key={n} className="bg-white p-6 md:p-7">
+              <p className="font-mono text-[12px] text-oxford">{n}</p>
+              <h3 className="mt-6 font-display text-[21px] font-bold tracking-[-0.02em]">{t}</h3>
+              <p className="mt-3 text-[14.5px] leading-relaxed">{d}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
       {/* Selected work */}
       <section id="work" className="mx-auto max-w-page scroll-mt-16 px-4 pt-24 sm:px-6 md:pt-32">
         <SectionHead
-          index="01 — Selected work"
-          title="Five banking AI systems, built end to end."
+          index="02 — Selected work"
+          title={<>Five banking AI systems, <span className="accent">built end to end.</span></>}
           aside="Each one is a working application with tests, a deployment and an evaluation on data I held back. All data is synthetic."
         />
         <div className="mt-6">
@@ -153,8 +199,8 @@ export default function Home() {
       {/* Other work */}
       <section id="other" className="mx-auto max-w-page scroll-mt-16 px-4 pt-20 sm:px-6">
         <SectionHead
-          index="02 — Other work"
-          title="Before and around the banking series."
+          index="03 — Other work"
+          title={<>Before and around <span className="accent">the banking series.</span></>}
           aside="Automation I built at work, open-source experiments and early projects. Workplace items have no code link because that code belongs to the employer."
         />
         <div className="mt-8 border-t border-silver">
@@ -183,7 +229,7 @@ export default function Home() {
 
       {/* Experience */}
       <section id="experience" className="mx-auto max-w-page scroll-mt-16 px-4 pt-24 sm:px-6">
-        <SectionHead index="03 — Experience" title="Where the domain knowledge comes from." />
+        <SectionHead index="04 — Experience" title={<>Where the domain knowledge <span className="accent">comes from.</span></>} />
         <div className="mt-8">
           {experience.map((e) => (
             <div key={e.role} className="grid gap-4 border-t border-silver py-8 md:grid-cols-12">
@@ -234,8 +280,8 @@ export default function Home() {
       {/* Expertise */}
       <section id="expertise" className="mx-auto max-w-page scroll-mt-16 px-4 pt-24 sm:px-6">
         <SectionHead
-          index="04 — Expertise"
-          title="What I can be trusted with."
+          index="05 — Expertise"
+          title={<>What I can be <span className="accent">trusted with.</span></>}
           aside="Listed only where the work above shows it, in code or in the job."
         />
         <div className="mt-8 grid border-t border-silver sm:grid-cols-2 lg:grid-cols-4">
@@ -251,35 +297,28 @@ export default function Home() {
       </section>
 
       {/* Contact */}
-      <section id="contact" className="mt-28 scroll-mt-16 bg-ink text-white">
-        <div className="mx-auto grid max-w-page gap-10 px-4 py-20 sm:px-6 md:grid-cols-12 md:py-28">
-          <div className="md:col-span-7">
-            <p className="font-mono text-[11.5px] uppercase tracking-[0.08em] text-[#8A929B]">05 — Contact</p>
-            <h2 className="mt-5 font-display text-[clamp(40px,6vw,72px)] font-semibold leading-[0.98] tracking-[-0.04em] text-white">
-              Open to an AI engineering move.
-            </h2>
-            <p className="mt-6 max-w-[52ch] text-[16px] leading-relaxed text-[#C9CED4]">
-              I am looking for an AI engineering, data or financial-crime technology role, through internal transfer
-              or a new opportunity, in Kuala Lumpur or remote. I bring the operations context and the engineering, and
-              I am happy to walk through any of the projects.
-            </p>
+      <section id="contact" className="mx-auto max-w-page scroll-mt-16 px-4 pb-24 pt-28 sm:px-6">
+        <div className="relative overflow-hidden rounded-lg bg-oxford px-6 py-16 text-center text-white sm:px-10 md:py-24">
+          <span className="tick tick-light">06 — Contact</span>
+          <h2 className="mx-auto mt-6 max-w-[16ch] font-display text-[clamp(40px,6vw,76px)] font-extrabold leading-[0.98] tracking-[-0.045em] text-white">
+            Let&apos;s talk about <span className="text-[#AFC3DE]">your next AI hire.</span>
+          </h2>
+          <p className="mx-auto mt-6 max-w-[56ch] text-[16.5px] leading-relaxed text-[#D9E2EE]">
+            Open to AI engineering, data and financial-crime technology roles, through internal transfer or a new
+            opportunity, in Kuala Lumpur or remote. I am happy to walk through any of the projects.
+          </p>
+          <div className="mt-10 flex flex-wrap justify-center gap-3">
+            <a href={`mailto:${site.email}`} className="inline-flex h-12 items-center gap-2 rounded-md bg-white px-6 text-[15px] font-semibold text-oxford hover:bg-[#E3EAF3]">
+              Email me
+            </a>
+            <a href={site.linkedin} className="inline-flex h-12 items-center gap-2 rounded-md border border-white/40 px-6 text-[15px] font-semibold text-white hover:bg-white/10">
+              LinkedIn <ArrowUpRight />
+            </a>
+            <a href={githubProfile} className="inline-flex h-12 items-center gap-2 rounded-md border border-white/40 px-6 text-[15px] font-semibold text-white hover:bg-white/10">
+              GitHub <ArrowUpRight />
+            </a>
           </div>
-          <div className="md:col-span-4 md:col-start-9 md:self-end">
-            <ul className="border-t border-white/15 text-[15px]">
-              {[
-                ["Email", site.email, `mailto:${site.email}`],
-                ["LinkedIn", "in/farrisnasarudin", site.linkedin],
-                ["GitHub", `github.com/${site.githubUser}`, githubProfile],
-              ].map(([k, v, href]) => (
-                <li key={k} className="border-b border-white/15">
-                  <a href={href} className="group flex items-baseline justify-between gap-4 py-4 hover:text-[#AFC3DE]">
-                    <span className="font-mono text-[11.5px] uppercase tracking-[0.08em] text-[#8A929B]">{k}</span>
-                    <span className="flex items-center gap-1.5 truncate">{v} <ArrowUpRight /></span>
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </div>
+          <p className="mt-8 font-mono text-[12.5px] text-[#AFC3DE]">{site.email}</p>
         </div>
       </section>
     </>

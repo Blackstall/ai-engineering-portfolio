@@ -4,7 +4,7 @@ import Link from "next/link";
 import { asset, githubProfile, site } from "@/content/site";
 import "./globals.css";
 
-const display = Manrope({ subsets: ["latin"], weight: ["500", "600", "700"], variable: "--font-display" });
+const display = Manrope({ subsets: ["latin"], weight: ["500", "600", "700", "800"], variable: "--font-display" });
 const sans = Inter({ subsets: ["latin"], weight: ["400", "500", "600"], variable: "--font-sans" });
 const mono = IBM_Plex_Mono({ subsets: ["latin"], weight: ["400", "500"], variable: "--font-mono" });
 
@@ -16,6 +16,7 @@ export const metadata: Metadata = {
 };
 
 const nav: [string, string][] = [
+  ["/#about", "About"],
   ["/#work", "Work"],
   ["/#experience", "Experience"],
   ["/#expertise", "Expertise"],
@@ -31,8 +32,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </a>
         <header className="sticky top-0 z-30 border-b border-silver bg-paper/95 backdrop-blur-[2px]">
           <div className="mx-auto flex h-14 max-w-page items-center justify-between px-4 sm:px-6">
-            <Link href="/" className="font-display text-[15px] font-semibold tracking-[-0.01em] text-ink">
-              Farris Nasarudin
+            <Link href="/" className="font-display text-[16px] font-extrabold tracking-[-0.02em] text-ink">
+              Farris Nasarudin<span className="text-oxford">.</span>
             </Link>
             <nav className="flex items-center gap-6 text-[13.5px] text-graphite" aria-label="Primary">
               {nav.map(([href, label]) => (

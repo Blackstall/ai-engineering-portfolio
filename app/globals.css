@@ -21,3 +21,24 @@ h1, h2, h3 { @apply font-display text-ink; letter-spacing: -0.02em; }
 .table-clean { @apply w-full border-collapse bg-white text-sm; }
 .table-clean th { @apply border-b border-line bg-mist px-3 py-2 text-left font-mono text-[11px] font-medium uppercase tracking-[0.06em] text-slate2; }
 .table-clean td { @apply border-b border-silver-2 px-3 py-2 align-top; }
+
+/* Signature details carried over from the earlier personal site, translated to Graphite. */
+.tick { @apply inline-flex items-center gap-2.5 font-mono text-[11.5px] font-medium uppercase tracking-[0.08em] text-slate2; }
+.tick::before, .tick::after {
+  content: ""; width: 8px; height: 8px; flex: none;
+  background: linear-gradient(#254A78, #254A78) 0 0 / 8px 2px no-repeat, linear-gradient(#254A78, #254A78) 0 0 / 2px 8px no-repeat;
+}
+.tick::after { transform: rotate(180deg); }
+.tick-light { color: #AFC3DE; }
+.tick-light::before, .tick-light::after {
+  background: linear-gradient(#AFC3DE, #AFC3DE) 0 0 / 8px 2px no-repeat, linear-gradient(#AFC3DE, #AFC3DE) 0 0 / 2px 8px no-repeat;
+}
+.accent { color: #254A78; }
+
+.ticker { overflow: hidden; mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); }
+.ticker-track { display: flex; width: max-content; animation: ticker 48s linear infinite; }
+@keyframes ticker { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .ticker-track { animation: none; } }
+
+.chip-float { @apply absolute z-10 inline-flex items-center gap-2 rounded-full border border-silver bg-white px-3.5 py-2 text-[13px] font-medium text-ink; box-shadow: 0 1px 2px rgba(17,24,32,.06), 0 6px 18px rgba(17,24,32,.08); }
+.chip-float::before { content: ""; width: 6px; height: 6px; border-radius: 9999px; background: #254A78; }
