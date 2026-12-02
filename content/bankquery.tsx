@@ -262,7 +262,7 @@ export function BankQueryCaseStudy({ project }: { project: ProjectCard }) {
           {/* O */}
           <Section id="links" eyebrow="O" title="Project links">
             <ul>
-              <li>Live demonstration: {project.demoUrl ? <a className="text-accent hover:underline" href={project.demoUrl}>{project.demoUrl}</a> : <span className="text-muted">not deployed yet</span>}</li>
+              <li>Live demonstration: {project.demoUrl ? <a className="text-accent hover:underline" href={project.demoUrl}>{project.demoUrl}</a> : <span className="text-muted">not deployed yet</span>} <span className="text-muted">(free tier, verified query library without an LLM; the model mode runs locally)</span></li>
               <li>GitHub repository: <a className="text-accent hover:underline" href={repoUrl(REPO)}>{repoUrl(REPO)}</a></li>
               <li>Technical documentation: <a className="text-accent hover:underline" href={`${repoUrl(REPO)}/blob/main/docs/ARCHITECTURE.md`}>docs/ARCHITECTURE.md</a> · <a className="text-accent hover:underline" href={`${repoUrl(REPO)}/blob/main/docs/EVALUATION.md`}>docs/EVALUATION.md</a></li>
             </ul>

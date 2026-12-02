@@ -92,5 +92,6 @@ export const projects: ProjectCard[] = [
     tech: ["Python", "LangChain", "Ollama", "sqlglot", "SQLAlchemy", "SQLite", "FastAPI", "React", "Recharts", "Docker"],
     status: "completed",
     screenshot: asset("/projects/bankquery-ai/01-llm-answer-bar.png"),
+    demoUrl: "https://bankquery-ai.onrender.com",
   },
 ];
