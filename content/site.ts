@@ -75,9 +75,10 @@ export const projects: ProjectCard[] = [
     tagline: "Intelligent financial document processing",
     category: "Document AI · Data Engineering",
     description:
-      "Extracts, validates and exports structured data from synthetic statements, invoices and corporate documents.",
-    tech: ["Python", "Docling", "Pydantic", "FastAPI", "Streamlit"],
-    status: "in-development",
+      "Extracts fields and tables from digital and scanned banking documents, checks that the numbers add up, and gives a reviewer an audited correction and approval screen.",
+    tech: ["Python", "Docling", "RapidOCR", "pdfplumber", "Ollama", "Pydantic", "FastAPI", "Streamlit", "SQLite", "Docker"],
+    status: "completed",
+    screenshot: asset("/projects/bankdoc-ai/01-review-layout-c-corrected.png"),
   },
   {
     slug: "bankquery-ai",
