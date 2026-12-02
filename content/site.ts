@@ -6,6 +6,10 @@ export const site = {
   linkedin: "", // optional: full LinkedIn profile URL
 };
 
+// Set at build time for GitHub Pages project sites (served under /<repo>).
+export const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+export const asset = (path: string) => `${BASE_PATH}${path}`;
+
 export const githubProfile = `https://github.com/${site.githubUser}`;
 export const repoUrl = (repo: string) => `${githubProfile}/${repo}`;
 
@@ -35,7 +39,7 @@ export const projects: ProjectCard[] = [
       "Answers corporate banking operations questions from policy and procedure documents, cites every source, and refuses questions the documents do not cover.",
     tech: ["Python", "FastAPI", "FastEmbed", "Hybrid search", "React", "TypeScript", "Docker"],
     status: "completed",
-    screenshot: "/projects/bankassist-ai/02-answer-with-citations.png",
+    screenshot: asset("/projects/bankassist-ai/02-answer-with-citations.png"),
     demoUrl: undefined,
   },
   {

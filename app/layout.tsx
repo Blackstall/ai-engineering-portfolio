@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { IBM_Plex_Mono, IBM_Plex_Sans } from "next/font/google";
 import Link from "next/link";
-import { githubProfile, site } from "@/content/site";
+import { asset, githubProfile, site } from "@/content/site";
 import "./globals.css";
 
 const sans = IBM_Plex_Sans({ subsets: ["latin"], weight: ["400", "500", "600"], variable: "--font-sans" });
@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   title: { default: `${site.name} — AI Engineering Portfolio`, template: `%s — ${site.name}` },
   description:
     "AI engineering projects for banking and financial services: RAG, machine learning, agentic AI, document AI and natural-language analytics.",
-  icons: { icon: "/favicon.svg" },
+  icons: { icon: asset("/favicon.svg") },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

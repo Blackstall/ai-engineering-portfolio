@@ -1,8 +1,8 @@
 import Link from "next/link";
 import { ButtonLink, Figure, Flow, MetricBar, Section, Tag } from "@/components/ui";
-import { repoUrl, type ProjectCard } from "@/content/site";
+import { asset, repoUrl, type ProjectCard } from "@/content/site";
 
-const IMG = "/projects/bankassist-ai";
+const IMG = asset("/projects/bankassist-ai");
 
 const toc = [
   ["overview", "Overview"], ["problem", "Business problem"], ["solution", "Solution"], ["showcase", "Application"],
