@@ -49,9 +49,11 @@ export const projects: ProjectCard[] = [
     tagline: "Corporate transaction risk detection",
     category: "Machine Learning · MLOps",
     description:
-      "Scores synthetic corporate transactions for risk, explains each prediction and routes high-risk items to a human review queue.",
-    tech: ["Python", "scikit-learn", "XGBoost", "MLflow", "FastAPI", "Streamlit"],
-    status: "in-development",
+      "Scores synthetic corporate payments for fraud risk, explains every score in plain language and routes risky payments to an audited human review queue.",
+    tech: ["Python", "pandas", "XGBoost", "scikit-learn", "MLflow", "FastAPI", "Streamlit", "Prometheus", "Grafana", "Docker"],
+    status: "completed",
+    screenshot: asset("/projects/fraudsense-ai/02-analyse-transaction.png"),
+    demoUrl: undefined,
   },
   {
     slug: "agentbank-ai",

@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Tag } from "@/components/ui";
 import { BankAssistCaseStudy } from "@/content/bankassist";
+import { FraudSenseCaseStudy } from "@/content/fraudsense";
 import { projects } from "@/content/site";
 
 export function generateStaticParams() {
@@ -18,6 +19,7 @@ export default function ProjectPage({ params }: { params: { slug: string } }) {
   const project = projects.find((p) => p.slug === params.slug);
   if (!project) notFound();
   if (project.slug === "bankassist-ai") return <BankAssistCaseStudy project={project} />;
+  if (project.slug === "fraudsense-ai") return <FraudSenseCaseStudy project={project} />;
 
   return (
     <div className="mx-auto max-w-page px-4 py-16 sm:px-6">

@@ -4,9 +4,9 @@ import { githubProfile, projects, repoUrl, site } from "@/content/site";
 
 const competencies: [string, string[]][] = [
   ["Generative AI & LLMs", ["Retrieval-augmented generation", "Prompt design for grounded answers", "Hallucination controls", "Azure OpenAI / OpenAI-compatible / Ollama"]],
-  ["Machine learning", ["Embeddings and vector search", "Hybrid lexical + semantic ranking", "Threshold tuning on held-out data", "Evaluation metrics"]],
+  ["Machine learning", ["Supervised classification: XGBoost, scikit-learn", "Point-in-time feature engineering", "Explainable AI with TreeSHAP", "Imbalanced-data evaluation and threshold policy", "Embeddings and hybrid vector search"]],
   ["Software engineering", ["Python, FastAPI, Pydantic", "React, TypeScript", "SQL and SQLite", "REST API design, pytest"]],
-  ["MLOps & delivery", ["Docker multi-stage builds", "GitHub Actions CI with evaluation", "Latency monitoring", "Reproducible synthetic data"]],
+  ["MLOps & delivery", ["MLflow experiment tracking", "Prometheus and Grafana monitoring, PSI drift", "Docker, Compose, GitHub Actions CI", "Retrain-and-compare reproducibility checks"]],
   ["AI governance & security", ["Append-only audit logging", "Input validation and rate limiting", "Prompt-injection mitigation", "Human-in-the-loop design"]],
 ];
 
