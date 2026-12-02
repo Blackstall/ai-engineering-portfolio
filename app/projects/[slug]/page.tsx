@@ -29,7 +29,7 @@ export default function ProjectPage({ params }: { params: { slug: string } }) {
 
   return (
     <div className="mx-auto max-w-page px-4 py-16 sm:px-6">
-      <Link href="/#projects" className="text-sm text-accent hover:underline">← All projects</Link>
+      <Link href="/#work" className="text-sm text-accent hover:underline">← Selected work</Link>
       <p className="mt-6 font-mono text-xs text-muted">PROJECT {project.number} · {project.category}</p>
       <h1 className="mt-2 text-3xl font-semibold text-charcoal">{project.name}</h1>
       <p className="text-lg text-navy-700">{project.tagline}</p>

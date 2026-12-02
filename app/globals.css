@@ -3,15 +3,21 @@
 @tailwind utilities;
 
 html { scroll-behavior: smooth; }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-body { @apply bg-white text-ink antialiased; }
-:focus-visible { outline: 2px solid #2557b8; outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+body { @apply bg-paper text-graphite antialiased; font-feature-settings: "cv11", "ss01"; }
+:focus-visible { outline: 2px solid #254A78; outline-offset: 3px; }
+::selection { background: #E3EAF3; color: #111820; }
+h1, h2, h3 { @apply font-display text-ink; letter-spacing: -0.02em; }
+
+.eyebrow { @apply font-mono text-[11.5px] font-medium uppercase tracking-[0.08em] text-slate2; }
+.num { font-variant-numeric: tabular-nums; }
+.link-arrow { @apply inline-flex items-center gap-1.5 font-medium text-oxford underline-offset-4 hover:underline; }
 
 .prose-body p { @apply mb-3 leading-relaxed; }
-.prose-body ul { @apply mb-3 list-disc space-y-1 pl-5; }
-.prose-body strong { @apply font-semibold text-charcoal; }
-.prose-body code { @apply rounded bg-navy-50 px-1 py-0.5 font-mono text-[0.85em] text-navy-800; }
+.prose-body ul { @apply mb-3 list-disc space-y-1 pl-5 marker:text-silver; }
+.prose-body strong { @apply font-semibold text-ink; }
+.prose-body code { @apply rounded-sm border border-silver-2 bg-white px-1 py-0.5 font-mono text-[0.85em] text-oxford-700; }
 
-.table-clean { @apply w-full border-collapse text-sm; }
-.table-clean th { @apply border-b border-line bg-navy-50 px-3 py-2 text-left text-xs font-semibold uppercase tracking-wide text-muted; }
-.table-clean td { @apply border-b border-line px-3 py-2 align-top; }
+.table-clean { @apply w-full border-collapse bg-white text-sm; }
+.table-clean th { @apply border-b border-line bg-mist px-3 py-2 text-left font-mono text-[11px] font-medium uppercase tracking-[0.06em] text-slate2; }
+.table-clean td { @apply border-b border-silver-2 px-3 py-2 align-top; }

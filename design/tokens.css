@@ -1,0 +1,72 @@
+/*
+ * Institutional Graphite — shared design tokens.
+ * Canonical copy. Each application vendors this file unchanged (see DESIGN.md §8).
+ * Fonts: Manrope (display), Inter (application), IBM Plex Mono (financial data).
+ */
+:root {
+  /* Core palette */
+  --ig-ink: #111820;          /* headings, primary text, dark surfaces */
+  --ig-graphite: #252B33;     /* body text, secondary dark surfaces */
+  --ig-oxford: #254A78;       /* the one accent: links, primary actions, data series 1 */
+  --ig-paper: #F5F4EF;        /* page background (portfolio), app chrome */
+  --ig-white: #FFFFFF;        /* application canvas, panels, tables */
+  --ig-silver: #D5D9DE;       /* hairlines, borders, dividers */
+
+  /* Derived neutrals (from Ink/Graphite/Silver; no new hues) */
+  --ig-ink-2: #1B222B;        /* raised surface on ink */
+  --ig-slate: #5B636D;        /* secondary text, captions (4.9:1 on white) */
+  --ig-slate-2: #8A929B;      /* tertiary text on ink, disabled */
+  --ig-mist: #EBECEE;         /* table header, subtle fill */
+  --ig-silver-2: #E6E8EB;     /* inner row dividers */
+
+  /* Accent ramp (Oxford Blue only) */
+  --ig-oxford-700: #1D3B60;   /* hover / pressed */
+  --ig-oxford-100: #E3EAF3;   /* selected row, focus halo, info fill */
+  --ig-oxford-50: #F1F4F9;
+
+  /* Status — muted, used for meaning only, never decoration */
+  --ig-positive: #2F6B4F;  --ig-positive-bg: #E8F1EC;
+  --ig-caution: #8A5A12;   --ig-caution-bg: #F6EEDF;
+  --ig-negative: #9B2C2C;  --ig-negative-bg: #F6E6E4;
+
+  /* Chart series (ordered; Oxford first, then neutrals, then a single warm) */
+  --ig-series-1: #254A78;
+  --ig-series-2: #7C93B2;
+  --ig-series-3: #252B33;
+  --ig-series-4: #A9B1BA;
+  --ig-series-5: #B07A2A;
+  --ig-series-6: #4F6F5F;
+
+  /* Typography */
+  --ig-font-display: "Manrope", "Inter", "Segoe UI", system-ui, sans-serif;
+  --ig-font-sans: "Inter", "Segoe UI", system-ui, sans-serif;
+  --ig-font-mono: "IBM Plex Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+
+  /* Type scale (application) */
+  --ig-text-xs: 11.5px;   /* labels, eyebrow, table header */
+  --ig-text-sm: 13px;     /* table cells, meta */
+  --ig-text-base: 14px;   /* application body */
+  --ig-text-md: 16px;     /* panel titles */
+  --ig-text-lg: 20px;     /* page titles */
+  --ig-text-xl: 28px;     /* KPI figures */
+
+  /* Spacing — 4px base */
+  --ig-space-1: 4px;  --ig-space-2: 8px;  --ig-space-3: 12px; --ig-space-4: 16px;
+  --ig-space-5: 20px; --ig-space-6: 24px; --ig-space-8: 32px; --ig-space-10: 40px;
+  --ig-space-12: 48px; --ig-space-16: 64px; --ig-space-24: 96px;
+
+  /* Shape and elevation — restrained */
+  --ig-radius-sm: 2px;    /* tags, inputs */
+  --ig-radius: 3px;       /* buttons, panels */
+  --ig-radius-lg: 4px;    /* images, dialogs (maximum) */
+  --ig-border: 1px solid var(--ig-silver);
+  --ig-shadow-1: 0 1px 0 rgba(17, 24, 32, 0.04);
+  --ig-shadow-2: 0 1px 2px rgba(17, 24, 32, 0.06), 0 4px 12px rgba(17, 24, 32, 0.04);
+
+  /* Focus */
+  --ig-focus: 0 0 0 2px var(--ig-white), 0 0 0 4px var(--ig-oxford);
+
+  /* Motion — functional only */
+  --ig-ease: cubic-bezier(0.2, 0, 0, 1);
+  --ig-duration: 120ms;
+}

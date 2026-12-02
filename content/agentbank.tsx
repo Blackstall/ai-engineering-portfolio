@@ -56,7 +56,7 @@ export function AgentBankCaseStudy({ project }: { project: ProjectCard }) {
       <section className="border-b border-line bg-navy-50">
         <div className="mx-auto grid max-w-page gap-10 px-4 py-12 sm:px-6 lg:grid-cols-[1fr_1.15fr] lg:items-center">
           <div>
-            <Link href="/#projects" className="text-sm text-accent hover:underline">← All projects</Link>
+            <Link href="/#work" className="text-sm text-accent hover:underline">← Selected work</Link>
             <p className="mt-5 font-mono text-xs uppercase tracking-widest text-accent">Project 03 · {project.category}</p>
             <h1 className="mt-2 text-4xl font-semibold tracking-tight text-charcoal">AgentBank AI</h1>
             <p className="mt-1 text-lg font-medium text-navy-700">{project.tagline}</p>
@@ -71,7 +71,7 @@ export function AgentBankCaseStudy({ project }: { project: ProjectCard }) {
             </div>
           </div>
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={`${IMG}/02-agent-run-llm-summary.png`} alt="AgentBank AI agent graph, timeline and reviewed summary" className="w-full rounded-lg border border-line shadow-sm" />
+          <img src={`${IMG}/02-agent-run-llm-summary.png`} alt="AgentBank AI agent graph, timeline and reviewed summary" className="w-full rounded-lg border border-line" />
         </div>
       </section>
 
