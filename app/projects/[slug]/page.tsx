@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Tag } from "@/components/ui";
+import { AgentBankCaseStudy } from "@/content/agentbank";
 import { BankAssistCaseStudy } from "@/content/bankassist";
 import { FraudSenseCaseStudy } from "@/content/fraudsense";
 import { projects } from "@/content/site";
@@ -20,6 +21,7 @@ export default function ProjectPage({ params }: { params: { slug: string } }) {
   if (!project) notFound();
   if (project.slug === "bankassist-ai") return <BankAssistCaseStudy project={project} />;
   if (project.slug === "fraudsense-ai") return <FraudSenseCaseStudy project={project} />;
+  if (project.slug === "agentbank-ai") return <AgentBankCaseStudy project={project} />;
 
   return (
     <div className="mx-auto max-w-page px-4 py-16 sm:px-6">

@@ -59,12 +59,13 @@ export const projects: ProjectCard[] = [
     slug: "agentbank-ai",
     number: "03",
     name: "AgentBank AI",
-    tagline: "Agentic banking operations assistant",
-    category: "Agentic AI · Process Automation",
+    tagline: "Agentic investigation assistant with human approval",
+    category: "Agentic AI · Multi-agent orchestration",
     description:
-      "Coordinates specialised agents to gather case data, assess fictional risk indicators and draft investigation summaries for human approval.",
-    tech: ["Python", "LangGraph", "FastAPI", "SQLite", "React"],
-    status: "in-development",
+      "Six cooperating agents gather evidence on a flagged case, score documented risk indicators, write a cited summary, check it, and stop for a person to approve.",
+    tech: ["Python", "LangGraph", "LangChain", "Pydantic", "Ollama", "FastAPI", "SQLite", "React", "TypeScript", "Docker"],
+    status: "completed",
+    screenshot: asset("/projects/agentbank-ai/02-agent-run-llm-summary.png"),
   },
   {
     slug: "bankdoc-ai",
