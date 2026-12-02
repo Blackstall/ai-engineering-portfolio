@@ -222,7 +222,7 @@ export function FraudSenseCaseStudy({ project }: { project: ProjectCard }) {
                 </tbody>
               </table>
             </div>
-            <p className="mt-4"><strong>Serving:</strong> single payment p50 48 ms / p95 50 ms over HTTP; 5,000-row batch 1.44 s (local CPU). <strong>Reproducibility:</strong> retraining from scratch reproduces the same dataset hash and metrics; CI repeats this on Linux. <strong>Tests:</strong> 23 pytest tests, including training/serving feature parity and audit-log immutability.</p>
+            <p className="mt-4"><strong>Serving:</strong> single payment p50 48 ms / p95 50 ms over HTTP; 5,000-row batch 1.44 s (local CPU). <strong>Reproducibility:</strong> retraining on the same platform reproduces the dataset and metrics exactly; on Linux CI the generated data differs slightly (floating-point differences across platforms) and the retrained model stays within tolerance (test PR-AUC 0.966 vs 0.965). <strong>Tests:</strong> 23 pytest tests, including training/serving feature parity and audit-log immutability.</p>
             <p><strong>How to read these numbers.</strong> The fraud patterns are synthetic and cleaner than real fraud, so PR-AUC 0.965 is not a claim about real-world performance. What carries over is the method: time-based validation, thresholds set on validation data, per-scenario recall, and an explicit trade-off between alert volume and fraud caught.</p>
           </Section>
 
