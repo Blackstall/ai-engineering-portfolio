@@ -40,7 +40,7 @@ export const projects: ProjectCard[] = [
     tech: ["Python", "FastAPI", "FastEmbed", "Hybrid search", "React", "TypeScript", "Docker"],
     status: "completed",
     screenshot: asset("/projects/bankassist-ai/02-answer-with-citations.png"),
-    demoUrl: undefined,
+    demoUrl: "https://bankassist-ai-1ohn.onrender.com",
   },
   {
     slug: "fraudsense-ai",

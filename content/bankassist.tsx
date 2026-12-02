@@ -158,7 +158,7 @@ export function BankAssistCaseStudy({ project }: { project: ProjectCard }) {
             <h3 className="mb-2 mt-6 font-semibold text-charcoal">Database</h3>
             <p><code>documents</code> 1—n <code>chunks</code> (text, page, section, 384-float embedding) · <code>conversations</code> 1—n <code>messages</code> (answer, citations JSON, status, grounded flag, latency) 1—0..1 <code>feedback</code> · <code>audit_log</code> (append-only via triggers).</p>
             <h3 className="mb-2 mt-6 font-semibold text-charcoal">Deployment</h3>
-            <p>Multi-stage Docker build: Node builds the frontend, then a slim Python image installs the API, <strong>bakes the embedding model into the image</strong> and runs as a non-root user on port 7860 (Hugging Face Spaces compatible). Docker Compose adds an Ollama container for fully local generation. GitHub Actions runs pytest, the frontend build, the retrieval evaluation and a container smoke test.</p>
+            <p>Multi-stage Docker build: Node builds the frontend, then a slim Python image installs the API, <strong>bakes the embedding model into the image</strong> and runs as a non-root user on the port the host provides; the public demo runs on Render's free tier from a Blueprint file. Docker Compose adds an Ollama container for fully local generation. GitHub Actions runs pytest, the frontend build, the retrieval evaluation and a container smoke test.</p>
             <p className="text-sm text-muted">Full Mermaid diagrams (system, ingestion, request sequence, ER diagram, deployment) are in <code>docs/ARCHITECTURE.md</code> in the repository.</p>
           </Section>
 
@@ -190,7 +190,7 @@ export function BankAssistCaseStudy({ project }: { project: ProjectCard }) {
                   <tr><td>AI / ML</td><td>FastEmbed, ONNX Runtime, BGE-small; Azure OpenAI / OpenAI-compatible / Ollama</td><td>Free local embeddings; choice of cloud or local LLM</td></tr>
                   <tr><td>Data engineering</td><td>pypdf, custom chunker, NumPy, BM25</td><td>Transparent, testable pipeline</td></tr>
                   <tr><td>DevOps</td><td>Docker, Docker Compose, GitHub Actions</td><td>Single-container deployment, CI with evaluation</td></tr>
-                  <tr><td>Cloud</td><td>Hugging Face Spaces (Docker); Azure OpenAI optional</td><td>Free hosting; enterprise LLM path</td></tr>
+                  <tr><td>Cloud</td><td>Render (Docker, free tier); Azure OpenAI optional</td><td>Free hosting; enterprise LLM path</td></tr>
                   <tr><td>Monitoring</td><td>Metrics endpoint, dashboard, append-only audit log</td><td>Observability without extra infrastructure</td></tr>
                 </tbody>
               </table>
@@ -280,7 +280,7 @@ export function BankAssistCaseStudy({ project }: { project: ProjectCard }) {
           {/* O */}
           <Section id="links" eyebrow="O" title="Project links">
             <ul>
-              <li>Live demonstration: <span className="text-muted">not deployed yet</span></li>
+              <li>Live demonstration: <a className="text-accent hover:underline" href={project.demoUrl}>{project.demoUrl}</a> <span className="text-muted">(Render free tier, extractive mode; the first visit after idle takes about a minute to wake)</span></li>
               <li>GitHub repository: <a className="text-accent hover:underline" href={repoUrl("bankassist-ai")}>{repoUrl("bankassist-ai")}</a></li>
               <li>Technical documentation: <a className="text-accent hover:underline" href={`${repoUrl("bankassist-ai")}/blob/main/docs/ARCHITECTURE.md`}>docs/ARCHITECTURE.md</a></li>
             </ul>
