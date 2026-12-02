@@ -79,6 +79,7 @@ export const projects: ProjectCard[] = [
     tech: ["Python", "Docling", "RapidOCR", "pdfplumber", "Ollama", "Pydantic", "FastAPI", "Streamlit", "SQLite", "Docker"],
     status: "completed",
     screenshot: asset("/projects/bankdoc-ai/01-review-layout-c-corrected.png"),
+    demoUrl: "https://bankdoc-ai.onrender.com",
   },
   {
     slug: "bankquery-ai",
