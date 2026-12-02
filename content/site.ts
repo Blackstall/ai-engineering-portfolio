@@ -66,6 +66,7 @@ export const projects: ProjectCard[] = [
     tech: ["Python", "LangGraph", "LangChain", "Pydantic", "Ollama", "FastAPI", "SQLite", "React", "TypeScript", "Docker"],
     status: "completed",
     screenshot: asset("/projects/agentbank-ai/02-agent-run-llm-summary.png"),
+    demoUrl: "https://agentbank-ai.onrender.com",
   },
   {
     slug: "bankdoc-ai",
