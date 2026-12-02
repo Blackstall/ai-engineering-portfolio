@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { @apply bg-white text-ink antialiased; }
+:focus-visible { outline: 2px solid #2557b8; outline-offset: 2px; }
+
+.prose-body p { @apply mb-3 leading-relaxed; }
+.prose-body ul { @apply mb-3 list-disc space-y-1 pl-5; }
+.prose-body strong { @apply font-semibold text-charcoal; }
+.prose-body code { @apply rounded bg-navy-50 px-1 py-0.5 font-mono text-[0.85em] text-navy-800; }
+
+.table-clean { @apply w-full border-collapse text-sm; }
+.table-clean th { @apply border-b border-line bg-navy-50 px-3 py-2 text-left text-xs font-semibold uppercase tracking-wide text-muted; }
+.table-clean td { @apply border-b border-line px-3 py-2 align-top; }

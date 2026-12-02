@@ -1,0 +1,85 @@
+// Edit these values before publishing.
+export const site = {
+  name: "Farris Nasarudin",
+  role: "AI Engineer — Banking & Financial Services",
+  githubUser: "Blackstall",
+  linkedin: "", // optional: full LinkedIn profile URL
+};
+
+export const githubProfile = `https://github.com/${site.githubUser}`;
+export const repoUrl = (repo: string) => `${githubProfile}/${repo}`;
+
+export type ProjectStatus = "completed" | "in-development";
+
+export interface ProjectCard {
+  slug: string;
+  number: string;
+  name: string;
+  tagline: string;
+  category: string;
+  description: string;
+  tech: string[];
+  status: ProjectStatus;
+  screenshot?: string;
+  demoUrl?: string; // set once deployed
+}
+
+export const projects: ProjectCard[] = [
+  {
+    slug: "bankassist-ai",
+    number: "01",
+    name: "BankAssist AI",
+    tagline: "Intelligent banking knowledge assistant",
+    category: "Generative AI · LLM · RAG",
+    description:
+      "Answers corporate banking operations questions from policy and procedure documents, cites every source, and refuses questions the documents do not cover.",
+    tech: ["Python", "FastAPI", "FastEmbed", "Hybrid search", "React", "TypeScript", "Docker"],
+    status: "completed",
+    screenshot: "/projects/bankassist-ai/02-answer-with-citations.png",
+    demoUrl: undefined,
+  },
+  {
+    slug: "fraudsense-ai",
+    number: "02",
+    name: "FraudSense AI",
+    tagline: "Corporate transaction risk detection",
+    category: "Machine Learning · MLOps",
+    description:
+      "Scores synthetic corporate transactions for risk, explains each prediction and routes high-risk items to a human review queue.",
+    tech: ["Python", "scikit-learn", "XGBoost", "MLflow", "FastAPI", "Streamlit"],
+    status: "in-development",
+  },
+  {
+    slug: "agentbank-ai",
+    number: "03",
+    name: "AgentBank AI",
+    tagline: "Agentic banking operations assistant",
+    category: "Agentic AI · Process Automation",
+    description:
+      "Coordinates specialised agents to gather case data, assess fictional risk indicators and draft investigation summaries for human approval.",
+    tech: ["Python", "LangGraph", "FastAPI", "SQLite", "React"],
+    status: "in-development",
+  },
+  {
+    slug: "bankdoc-ai",
+    number: "04",
+    name: "BankDoc AI",
+    tagline: "Intelligent financial document processing",
+    category: "Document AI · Data Engineering",
+    description:
+      "Extracts, validates and exports structured data from synthetic statements, invoices and corporate documents.",
+    tech: ["Python", "Docling", "Pydantic", "FastAPI", "Streamlit"],
+    status: "in-development",
+  },
+  {
+    slug: "bankquery-ai",
+    number: "05",
+    name: "BankQuery AI",
+    tagline: "Natural-language banking analytics",
+    category: "Generative AI · SQL · BI",
+    description:
+      "Turns analytics questions into validated, read-only SQL over a synthetic banking database and charts the results.",
+    tech: ["Python", "FastAPI", "SQLite", "SQLAlchemy", "React", "Recharts"],
+    status: "in-development",
+  },
+];
