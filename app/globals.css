@@ -2,6 +2,7 @@
 @tailwind components;
 @tailwind utilities;
 
+:root { --font-display: "Manrope"; --font-sans: "Inter"; --font-mono: "IBM Plex Mono"; }
 html { scroll-behavior: smooth; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
 body { @apply bg-paper text-graphite antialiased; font-feature-settings: "cv11", "ss01"; }

@@ -1,12 +1,8 @@
 import type { Metadata } from "next";
-import { IBM_Plex_Mono, Inter, Manrope } from "next/font/google";
 import Link from "next/link";
 import { asset, githubProfile, site } from "@/content/site";
 import "./globals.css";
 
-const display = Manrope({ subsets: ["latin"], weight: ["500", "600", "700", "800"], variable: "--font-display" });
-const sans = Inter({ subsets: ["latin"], weight: ["400", "500", "600"], variable: "--font-sans" });
-const mono = IBM_Plex_Mono({ subsets: ["latin"], weight: ["400", "500"], variable: "--font-mono" });
 
 export const metadata: Metadata = {
   title: { default: `${site.name} — Financial crime analyst & AI engineer`, template: `%s — ${site.name}` },
@@ -25,7 +21,17 @@ const nav: [string, string][] = [
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${display.variable} ${sans.variable} ${mono.variable}`}>
+    <html lang="en">
+      <head>
+        {/* Fonts load in the browser, so the static build never depends on a network fetch. */}
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        {/* eslint-disable-next-line @next/next/no-page-custom-font */}
+        <link
+          rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Manrope:wght@500;600;700;800&display=swap"
+        />
+      </head>
       <body className="font-sans">
         <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:bg-white focus:px-3 focus:py-2">
           Skip to content
