@@ -53,7 +53,7 @@ export const projects: ProjectCard[] = [
     tech: ["Python", "pandas", "XGBoost", "scikit-learn", "MLflow", "FastAPI", "Streamlit", "Prometheus", "Grafana", "Docker"],
     status: "completed",
     screenshot: asset("/projects/fraudsense-ai/02-analyse-transaction.png"),
-    demoUrl: undefined,
+    demoUrl: "https://fraudsense-ai-33lx.onrender.com",
   },
   {
     slug: "agentbank-ai",
