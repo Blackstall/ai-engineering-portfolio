@@ -86,10 +86,11 @@ export const projects: ProjectCard[] = [
     number: "05",
     name: "BankQuery AI",
     tagline: "Natural-language banking analytics",
-    category: "Generative AI · SQL · BI",
+    category: "Generative AI · Natural language to SQL · BI",
     description:
-      "Turns analytics questions into validated, read-only SQL over a synthetic banking database and charts the results.",
-    tech: ["Python", "FastAPI", "SQLite", "SQLAlchemy", "React", "Recharts"],
-    status: "in-development",
+      "Turns business questions into one validated, read-only SQL query over a synthetic banking database, charts the result, and enforces safety inside the database engine, not the prompt.",
+    tech: ["Python", "LangChain", "Ollama", "sqlglot", "SQLAlchemy", "SQLite", "FastAPI", "React", "Recharts", "Docker"],
+    status: "completed",
+    screenshot: asset("/projects/bankquery-ai/01-llm-answer-bar.png"),
   },
 ];

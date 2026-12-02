@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { Tag } from "@/components/ui";
 import { AgentBankCaseStudy } from "@/content/agentbank";
 import { BankDocCaseStudy } from "@/content/bankdoc";
+import { BankQueryCaseStudy } from "@/content/bankquery";
 import { BankAssistCaseStudy } from "@/content/bankassist";
 import { FraudSenseCaseStudy } from "@/content/fraudsense";
 import { projects } from "@/content/site";
@@ -24,6 +25,7 @@ export default function ProjectPage({ params }: { params: { slug: string } }) {
   if (project.slug === "fraudsense-ai") return <FraudSenseCaseStudy project={project} />;
   if (project.slug === "agentbank-ai") return <AgentBankCaseStudy project={project} />;
   if (project.slug === "bankdoc-ai") return <BankDocCaseStudy project={project} />;
+  if (project.slug === "bankquery-ai") return <BankQueryCaseStudy project={project} />;
 
   return (
     <div className="mx-auto max-w-page px-4 py-16 sm:px-6">
