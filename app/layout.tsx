@@ -5,7 +5,7 @@ import "./globals.css";
 
 
 export const metadata: Metadata = {
-  title: { default: `${site.name} — Financial crime analyst & AI engineer`, template: `%s — ${site.name}` },
+  title: { default: `${site.name} — Financial crime analyst building AI for banking`, template: `%s — ${site.name}` },
   description:
     "Farris Nasarudin: corporate fraud analyst in Kuala Lumpur building AI systems for banking operations — retrieval, machine learning, agents, document AI and natural-language analytics.",
   icons: { icon: asset("/favicon.svg") },

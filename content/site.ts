@@ -126,7 +126,7 @@ export interface OtherWork {
   context?: string;
 }
 
-// Everything here is my own work; workplace items carry no code link because the code belongs to the employer.
+// Personal, client, team and workplace projects; workplace items carry no code link because the code belongs to the employer.
 export const otherWork: OtherWork[] = [
   {
     year: "2026",
@@ -151,7 +151,7 @@ export const otherWork: OtherWork[] = [
     summary: "A FastAPI backend for insurance claims, with ML approval and coverage prediction, anomaly detection for suspicious claims and a RAG chat for policy questions.",
     stack: "Python · FastAPI · scikit-learn · RAG",
     href: "https://github.com/Blackstall/claim-ai-malaysia-automator",
-    context: "Pitch prototype",
+    context: "Team hackathon prototype",
   },
   {
     year: "2025",
@@ -226,7 +226,7 @@ export const credentials: [string, string][] = [
   ["AWS Cloud Foundations", "Amazon Web Services"],
   ["IBM AI Fundamentals", "IBM"],
   ["Oracle Database Operations", "Oracle Academy"],
-  ["SAP S/4HANA FICO", "In progress · FI & CO"],
+  ["SAP S/4HANA Cloud Private Edition, Financial Accounting", "SAP Certified · 2026"],
   ["Takaful Basic Examination", "Parts A, B & C · Malaysian Takaful Association"],
   ["Intensive Excel", "HRD Corp · e-LATiH"],
 ];
