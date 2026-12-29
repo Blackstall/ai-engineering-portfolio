@@ -8,7 +8,9 @@ Built with Next.js 14 (App Router, static export), TypeScript and Tailwind CSS.
 | `/` | Introduction, project cards, competencies, background |
 | `/projects/bankassist-ai` | Full case study (completed) |
 | `/projects/fraudsense-ai` | Full case study (completed) |
-| `/projects/fraudsense-ai`, `/agentbank-ai`, `/bankdoc-ai`, `/bankquery-ai` | Marked "In development" |
+| `/projects/agentbank-ai` | Full case study (completed) |
+| `/projects/bankdoc-ai` | Full case study (completed) |
+| `/projects/bankquery-ai` | Full case study (completed) |
 
 ## Run locally
 
